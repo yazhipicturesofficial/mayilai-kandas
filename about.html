@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the story, mission, and vision of Mayilai Kandas Veg Hotel. Learn why we are Mayiladuthurai's favorite choice for authentic, hygienic, and traditional South Indian vegetarian dining.">
+  <title>About Us - Mayilai Kandas Veg Hotel</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts (Playfair Display & Poppins) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+  <!-- Custom Stylesheet -->
+  <link href="styles.css" rel="stylesheet">
+  <style>
+    /* Inner Page Hero Specific adjustments */
+    .hero-inner {
+      height: 60vh;
+      min-height: 400px;
+      background: url('assets/hero.png') no-repeat center center/cover;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .value-item {
+      background-color: var(--card-bg);
+      border-radius: 15px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-soft);
+      border-top: 4px solid var(--accent-color);
+      transition: var(--transition-smooth);
+      text-align: center;
+      height: 100%;
+      cursor: pointer;
+    }
+
+    .value-item:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: var(--shadow-medium);
+      border-top-color: var(--primary-color);
+    }
+
+    .cta-section {
+      background: linear-gradient(rgba(46, 125, 50, 0.9), rgba(46, 125, 50, 0.95)), url('assets/interior.png') no-repeat center center/cover;
+      color: #FFF8E7;
+      padding: 6rem 0;
+      text-align: center;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Solid Navigation Bar for Inner Page -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom navbar-scrolled" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html#home">
+        <span class="brand-title">Mayilai Kandas</span>
+        <span class="brand-subtitle">Veg Hotel</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#why-choose-us">Why Choose Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#menu">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#gallery">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#reviews">Reviews</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <header class="hero-inner" id="about-hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1 class="hero-title animate__animated animate__fadeInDown mb-2">About Mayilai Kandas Veg Hotel</h1>
+      <p class="hero-tagline animate__animated animate__fadeInUp animate__delay-1s fs-4">Taste Tradition, Served Fresh.</p>
+    </div>
+  </header>
+
+  <!-- Our Story, Mission & Vision Section -->
+  <section class="section-padding" id="our-story-details">
+    <div class="container">
+      <div class="row align-items-center mb-5">
+        <!-- Story Image -->
+        <div class="col-lg-6 mb-4 mb-lg-0 reveal-left">
+          <div class="about-img-wrapper">
+            <img src="assets/about.png" alt="Traditional Kitchen Ingredients" class="about-img" style="height: 450px;">
+          </div>
+        </div>
+        <!-- Story Content -->
+        <div class="col-lg-6 ps-lg-5 reveal-right">
+          <div class="section-title-wrapper text-start mb-4">
+            <span class="section-subtitle">Since Generations</span>
+            <h2 class="section-title section-title-left">Our Story</h2>
+          </div>
+          <p class="lead mb-4" style="color: var(--primary-color); font-weight: 500;">
+            Welcome to Mayilai Kandas Veg Hotel, where tradition meets taste.
+          </p>
+          <p class="mb-0">
+            We have been serving authentic South Indian vegetarian cuisine with passion, freshness, and hospitality. Every dish is prepared using quality ingredients and traditional recipes to deliver a memorable dining experience. Our goal is to bring the rich heritage of South Indian cuisine to your plate, cooked under strict hygienic standards while retaining domestic warmth.
+          </p>
+        </div>
+      </div>
+
+      <!-- Mission & Vision row -->
+      <div class="row g-4 mt-5">
+        <!-- Mission -->
+        <div class="col-md-6 reveal-left">
+          <div class="card border-0 shadow-sm rounded-4 p-5 h-100" style="background-color: var(--card-bg); border-top: 5px solid var(--primary-color) !important;">
+            <div class="feature-icon-wrapper mb-4">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3 class="fw-bold mb-3" style="color: var(--primary-color);">Our Mission</h3>
+            <p class="mb-0 text-muted" style="line-height: 1.7;">
+              To provide fresh, hygienic, and delicious vegetarian food while preserving the authentic flavors of South Indian cuisine and ensuring every guest feels at home.
+            </p>
+          </div>
+        </div>
+        <!-- Vision -->
+        <div class="col-md-6 reveal-right">
+          <div class="card border-0 shadow-sm rounded-4 p-5 h-100" style="background-color: var(--card-bg); border-top: 5px solid var(--accent-color) !important;">
+            <div class="feature-icon-wrapper mb-4" style="color: var(--accent-color); background-color: rgba(201, 162, 39, 0.1);">
+              <i class="fas fa-eye"></i>
+            </div>
+            <h3 class="fw-bold mb-3" style="color: var(--text-color);">Our Vision</h3>
+            <p class="mb-0 text-muted" style="line-height: 1.7;">
+              To become one of the most trusted vegetarian restaurants by offering exceptional food, outstanding service, and a warm family-friendly atmosphere.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Cards Section -->
+  <section class="section-padding bg-white" id="why-us">
+    <div class="container">
+      <div class="section-title-wrapper text-center">
+        <span class="section-subtitle">What Sets Us Apart</span>
+        <h2 class="section-title">Why Choose Us</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-lg-4 col-md-6 reveal delay-1">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <h4 class="feature-title">100% Pure Vegetarian</h4>
+            <p class="feature-desc">Dedicated vegetarian kitchen with pure dairy and premium plant-based ingredients only.</p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-lg-4 col-md-6 reveal delay-2">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h4 class="feature-title">Fresh Ingredients</h4>
+            <p class="feature-desc">All products and vegetables are sourced locally every morning to guarantee crispness and flavor.</p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-lg-4 col-md-6 reveal delay-3">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-mortar-pestle"></i>
+            </div>
+            <h4 class="feature-title">Authentic South Indian Recipes</h4>
+            <p class="feature-desc">Aromatic spice mixes ground by hand, prepared following traditional family recipes.</p>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-lg-4 col-md-6 reveal delay-4">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-pump-soap"></i>
+            </div>
+            <h4 class="feature-title">Hygienic Kitchen</h4>
+            <p class="feature-desc">Clean water usage, stainless steel equipment, and daily sanitation guidelines strictly followed.</p>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="col-lg-4 col-md-6 reveal delay-5">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-users"></i>
+            </div>
+            <h4 class="feature-title">Family-Friendly Dining</h4>
+            <p class="feature-desc">Comfortable seating layouts with pleasant background lighting tailored for families.</p>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="col-lg-4 col-md-6 reveal delay-6">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-smile-beam"></i>
+            </div>
+            <h4 class="feature-title">Excellent Customer Service</h4>
+            <p class="feature-desc">Attentive, welcoming, and fast table service to make you feel right at home.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Specialties Section -->
+  <section class="section-padding" id="specialties">
+    <div class="container">
+      <div class="section-title-wrapper text-center">
+        <span class="section-subtitle">Our Finest Offerings</span>
+        <h2 class="section-title">Our Specialties</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Specialty 1 -->
+        <div class="col-lg-4 col-md-6 reveal delay-1">
+          <div class="dish-card">
+            <div class="dish-img-wrapper">
+              <img src="assets/hero.png" alt="South Indian Meals" class="dish-img">
+            </div>
+            <div class="dish-content text-center">
+              <h4 class="dish-title">Traditional South Indian Meals</h4>
+              <p class="dish-desc">A full thali consisting of traditional rice, piping hot sambar, rasam, kootu, and sweet payasam on a banana leaf.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Specialty 2 -->
+        <div class="col-lg-4 col-md-6 reveal delay-2">
+          <div class="dish-card">
+            <div class="dish-img-wrapper">
+              <img src="assets/dosa.png" alt="Crispy Dosas" class="dish-img">
+            </div>
+            <div class="dish-content text-center">
+              <h4 class="dish-title">Crispy Dosas</h4>
+              <p class="dish-desc">Paper-thin crispy ghee roasts and masala dosas served with fresh stone-ground coconut chutneys.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Specialty 3 -->
+        <div class="col-lg-4 col-md-6 reveal delay-3">
+          <div class="dish-card">
+            <div class="dish-img-wrapper">
+              <img src="assets/idli_vada.png" alt="Idli Vada" class="dish-img">
+            </div>
+            <div class="dish-content text-center">
+              <h4 class="dish-title">Soft Idlis & Medu Vadas</h4>
+              <p class="dish-desc">Pillowy soft steamed idlis paired with golden-fried crunchy urad dal vadas.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Specialty 4 -->
+        <div class="col-lg-4 col-md-6 reveal delay-4">
+          <div class="dish-card">
+            <div class="dish-img-wrapper">
+              <img src="assets/hero.png" alt="Pongal Poori" class="dish-img">
+            </div>
+            <div class="dish-content text-center">
+              <h4 class="dish-title">Pongal & Poori</h4>
+              <p class="dish-desc">Melting ghee pongal with cashews, and puffed-up pooris served with flavor-rich potato masala.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Specialty 5 -->
+        <div class="col-lg-4 col-md-6 reveal delay-5">
+          <div class="dish-card">
+            <div class="dish-img-wrapper">
+              <img src="assets/coffee.png" alt="Filter Coffee" class="dish-img">
+            </div>
+            <div class="dish-content text-center">
+              <h4 class="dish-title">Filter Coffee</h4>
+              <p class="dish-desc">Rich chicory frothed filter coffee brewed using traditional brass filters and tumblers.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Specialty 6 -->
+        <div class="col-lg-4 col-md-6 reveal delay-6">
+          <div class="dish-card">
+            <div class="dish-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=600&q=80" alt="Fresh Juices" class="dish-img">
+            </div>
+            <div class="dish-content text-center">
+              <h4 class="dish-title">Fresh Juices</h4>
+              <p class="dish-desc">Chilled, freshly squeezed seasonal fruit juices with zero artificial sweeteners or colorants.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Values Section -->
+  <section class="section-padding bg-white" id="values">
+    <div class="container">
+      <div class="section-title-wrapper text-center">
+        <span class="section-subtitle">Our Foundation</span>
+        <h2 class="section-title">Our Core Values</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Quality -->
+        <div class="col-lg-2 col-md-4 col-6 reveal delay-1">
+          <div class="value-item" data-bs-toggle="modal" data-bs-target="#valueModal" data-title="Quality" data-icon="fas fa-award text-warning" data-desc="We never compromise on quality. Every dish is prepared using carefully selected ingredients, maintaining authentic taste, freshness, and the highest standards of cleanliness. Our goal is to serve food that exceeds customer expectations every single time.">
+            <i class="fas fa-award mb-3 text-warning" style="font-size: 2.2rem;"></i>
+            <h5 class="fw-bold mb-0">Quality</h5>
+          </div>
+        </div>
+        <!-- Freshness -->
+        <div class="col-lg-2 col-md-4 col-6 reveal delay-2">
+          <div class="value-item" data-bs-toggle="modal" data-bs-target="#valueModal" data-title="Freshness" data-icon="fas fa-carrot text-success" data-desc="Fresh ingredients are the heart of every meal we serve. From vegetables to spices, everything is sourced and prepared daily to ensure natural flavor, freshness, and nutritional value.">
+            <i class="fas fa-carrot mb-3 text-success" style="font-size: 2.2rem;"></i>
+            <h5 class="fw-bold mb-0">Freshness</h5>
+          </div>
+        </div>
+        <!-- Hygiene -->
+        <div class="col-lg-2 col-md-4 col-6 reveal delay-3">
+          <div class="value-item" data-bs-toggle="modal" data-bs-target="#valueModal" data-title="Hygiene" data-icon="fas fa-soap text-info" data-desc="We maintain a clean kitchen, sanitized cooking environment, and strict food safety standards. Every meal is prepared with care to ensure a safe and healthy dining experience.">
+            <i class="fas fa-soap mb-3 text-info" style="font-size: 2.2rem;"></i>
+            <h5 class="fw-bold mb-0">Hygiene</h5>
+          </div>
+        </div>
+        <!-- Tradition -->
+        <div class="col-lg-2 col-md-4 col-6 reveal delay-4">
+          <div class="value-item" data-bs-toggle="modal" data-bs-target="#valueModal" data-title="Tradition" data-icon="fas fa-dharmachakra" style="border-top-color: var(--accent-color);" data-desc="Our recipes are inspired by authentic South Indian culinary traditions that have been passed down through generations. Every dish reflects the rich heritage and timeless flavors of South Indian cuisine.">
+            <i class="fas fa-dharmachakra mb-3" style="font-size: 2.2rem; color: var(--accent-color);"></i>
+            <h5 class="fw-bold mb-0">Tradition</h5>
+          </div>
+        </div>
+        <!-- Customer Satisfaction -->
+        <div class="col-lg-2 col-md-4 col-6 reveal delay-5">
+          <div class="value-item" data-bs-toggle="modal" data-bs-target="#valueModal" data-title="Customer Satisfaction" data-icon="fas fa-thumbs-up text-primary" data-desc="Customer happiness is our highest priority. We strive to provide delicious food, quick service, and a warm dining experience that encourages every guest to return.">
+            <i class="fas fa-thumbs-up mb-3 text-primary" style="font-size: 2.2rem;"></i>
+            <h5 class="fw-bold mb-0">Satisfaction</h5>
+          </div>
+        </div>
+        <!-- Hospitality -->
+        <div class="col-lg-2 col-md-4 col-6 reveal delay-6">
+          <div class="value-item" data-bs-toggle="modal" data-bs-target="#valueModal" data-title="Hospitality" data-icon="fas fa-handshake" style="border-top-color: var(--primary-color);" data-desc="We welcome every guest with warmth, respect, and genuine care. Our friendly service and comfortable atmosphere ensure that every visit feels like dining at home.">
+            <i class="fas fa-handshake mb-3" style="font-size: 2.2rem; color: var(--primary-color);"></i>
+            <h5 class="fw-bold mb-0">Hospitality</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4 reveal delay-4">
+        <p class="text-muted mb-0" style="font-size: 0.9rem; font-style: italic;">
+          <i class="fas fa-info-circle me-1" style="color: var(--accent-color);"></i>Click any value to learn more.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section class="cta-section">
+    <div class="container hero-content">
+      <h2 class="display-font mb-4 fs-1 text-white">Experience Authentic Taste</h2>
+      <p class="lead mb-5 max-width-600 mx-auto text-light">
+        Come and experience the true taste of South Indian vegetarian cuisine at Mayilai Kandas Veg Hotel.
+      </p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="index.html#menu" class="btn btn-premium btn-premium-primary">View Menu</a>
+        <a href="index.html#contact" class="btn btn-premium btn-premium-outline">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Brand / About -->
+        <div class="col-lg-4 col-md-6 footer-brand">
+          <h3>Mayilai Kandas</h3>
+          <p class="mt-3">
+            Crafting premium, traditional South Indian vegetarian delicacies with a focus on hygiene, authenticity, and excellent family hospitality.
+          </p>
+          <div class="social-icons mt-4">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+          </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="index.html#why-choose-us">Why Choose Us</a></li>
+            <li><a href="index.html#menu">Our Menu</a></li>
+            <li><a href="index.html#gallery">Gallery</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <!-- Opening Hours -->
+        <div class="col-lg-3 col-md-6">
+          <h4>Opening Hours</h4>
+          <ul class="footer-links">
+            <li>Monday - Sunday:<br><span class="text-white">06:30 AM - 10:00 PM</span></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-3 col-md-6">
+          <h4>Contact Info</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt me-2" style="color: var(--accent-color);"></i> 34A, Thirumanjana St, Thiruvizhandur, Mayiladuthurai</li>
+            <li class="mt-2"><i class="fas fa-phone-alt me-2" style="color: var(--accent-color);"></i> 088254 15784</li>
+            <li class="mt-2"><i class="fab fa-whatsapp me-2" style="color: var(--accent-color);"></i> 088254 15784</li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Footer Bottom -->
+      <div class="footer-bottom text-center">
+        <p class="mb-0">&copy; 2026 Mayilai Kandas Veg Hotel. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Value Modal -->
+  <div class="modal fade" id="valueModal" tabindex="-1" aria-labelledby="valueModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow" style="background-color: var(--bg-color);">
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center px-5 pb-5">
+          <div class="value-modal-icon-wrapper mb-4 d-inline-flex align-items-center justify-content-center rounded-circle" style="width: 80px; height: 80px; background-color: rgba(46, 125, 50, 0.1); color: var(--primary-color); font-size: 2.5rem;">
+            <i id="valueModalIcon" class="fas fa-award"></i>
+          </div>
+          <h3 class="fw-bold mb-3" id="valueModalTitle" style="color: var(--primary-color); font-family: var(--font-headings);">Quality</h3>
+          <p class="mb-0 text-muted" id="valueModalDesc" style="line-height: 1.7; font-size: 1.05rem;">
+            Detailed description...
+          </p>
+        </div>
+        <div class="modal-footer border-0 pt-0 justify-content-center pb-4">
+          <button type="button" class="btn btn-premium btn-premium-solid px-4 py-2" data-bs-dismiss="modal" style="background-color: var(--primary-color); border-color: var(--primary-color); color: #FFF8E7;">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 Bundle with Popper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="scripts.js"></script>
+  <!-- Modal Trigger Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const valueModal = document.getElementById('valueModal');
+      if (valueModal) {
+        valueModal.addEventListener('show.bs.modal', (event) => {
+          const card = event.relatedTarget;
+          const title = card.getAttribute('data-title');
+          const desc = card.getAttribute('data-desc');
+          const iconClass = card.getAttribute('data-icon');
+          
+          const modalTitle = valueModal.querySelector('#valueModalTitle');
+          const modalDesc = valueModal.querySelector('#valueModalDesc');
+          const modalIcon = valueModal.querySelector('#valueModalIcon');
+          
+          modalTitle.textContent = title;
+          modalDesc.textContent = desc;
+          
+          // Reset classes and set new class
+          modalIcon.className = iconClass;
+        });
+      }
+    });
+  </script>
+</body>
+</html>
